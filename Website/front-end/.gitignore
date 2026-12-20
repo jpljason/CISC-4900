@@ -11,6 +11,12 @@
 # production
 /build
 
+# Python virtual environments
+venv/
+.venv/
+
+.env
+
 # misc
 .DS_Store
 .env.local
