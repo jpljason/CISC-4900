@@ -3,6 +3,8 @@ import "../styles/evaluation.css";
 import { useMap, MapContainer, TileLayer, GeoJSON, CircleMarker, Popup } from "react-leaflet";
 import L from "leaflet";
 
+const CARTO_API_KEY = process.env.REACT_APP_CARTO_API_KEY; //get API key from .env
+
 //The main component of Evaluation
 export default function Evaluation() {
   //Switch between maps in the page
@@ -189,7 +191,7 @@ export default function Evaluation() {
           >
             <TileLayer
               attribution='&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors &copy; <a href="https://carto.com/attributions">CARTO</a>'
-              url="https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png"
+              url={`https://basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}.png?key=${CARTO_API_KEY}`}
             />
             {byLocation && <PutMarker />}
             <ZoomToLocation byLocation={byLocation} latCenter={latCenter} longCenter={longCenter}/>
@@ -570,7 +572,7 @@ export default function Evaluation() {
             </div>
             <TileLayer
               attribution='&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors &copy; <a href="https://carto.com/attributions">CARTO</a>'
-              url="https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png"
+              url={`https://basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}.png?key=${CARTO_API_KEY}`}
             />
             <PutMarker />
           </MapContainer>
