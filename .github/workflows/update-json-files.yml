@@ -3,7 +3,6 @@ name: Update JSON files
 on:
   workflow_dispatch:
   schedule:
-    - cron: '10 2 21 12 *'
     #Runs on January 7th
     - cron: '12 5 7 1 *' #12:12 AM / 1:12 AM U.S EST
     - cron: '12 17 7 1 *' #12:12 PM / 1:12 PM U.S EST
@@ -20,7 +19,7 @@ jobs:
       - name: Set up Python
         uses: actions/setup-python@v4
         with:
-          python-version: '3.9'
+          python-version: '3.12'
 
       - name: Install dependencies
         run: |
