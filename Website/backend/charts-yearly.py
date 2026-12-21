@@ -44,7 +44,7 @@ def get_and_filter_data(params):
 
   # data types for each column 
   dtypes={
-  'collision_id' : 'int64',
+  'collision_id' : 'string',
   'borough' : 'string',
   'zip_code' : 'string',
   'latitude' : 'float64', 
