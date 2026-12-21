@@ -1,8 +1,9 @@
 name: Update JSON files
 
 on:
+  workflow_dispatch:
   schedule:
-    - cron: '40 1 21 12 *'
+    - cron: '10 2 21 12 *'
     #Runs on January 7th
     - cron: '12 5 7 1 *' #12:12 AM / 1:12 AM U.S EST
     - cron: '12 17 7 1 *' #12:12 PM / 1:12 PM U.S EST
