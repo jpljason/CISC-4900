@@ -2,445 +2,445 @@
     "contributing_factors": {
         "1": [
             "Driver Inattention/Distraction",
-            415914
+            405022
         ],
         "2": [
             "Following Too Closely",
-            115024
+            120248
         ],
         "3": [
             "Failure to Yield Right-of-Way",
-            110705
+            105972
         ],
         "4": [
-            "Other Vehicular",
-            68293
+            "Passing or Lane Usage Improper",
+            70073
         ],
         "5": [
             "Backing Unsafely",
-            66528
+            62248
         ],
         "6": [
-            "Passing or Lane Usage Improper",
-            66293
+            "Passing Too Closely",
+            61722
         ],
         "7": [
-            "Passing Too Closely",
-            58761
+            "Other Vehicular",
+            57892
         ],
         "8": [
             "Unsafe Lane Changing",
-            41741
+            43640
         ],
         "9": [
             "Turning Improperly",
-            41306
+            36734
         ],
         "10": [
-            "Traffic Control Disregarded",
-            35167
+            "Unsafe Speed",
+            36102
         ],
         "11": [
-            "Unsafe Speed",
-            33256
+            "Traffic Control Disregarded",
+            34299
         ],
         "12": [
             "Driver Inexperience",
-            29856
+            28947
         ],
         "13": [
             "Reaction to Uninvolved Vehicle",
-            21223
+            22243
         ],
         "14": [
-            "Fatigued/Drowsy",
-            19839
+            "Alcohol Involvement",
+            19235
         ],
         "15": [
-            "Alcohol Involvement",
-            19311
+            "View Obstructed/Limited",
+            14257
         ],
         "16": [
             "Pavement Slippery",
-            15779
+            13612
         ],
         "17": [
-            "View Obstructed/Limited",
-            14125
+            "Pedestrian/Bicyclist/Other Pedestrian Error/Confusion",
+            13432
         ],
         "18": [
-            "Pedestrian/Bicyclist/Other Pedestrian Error/Confusion",
-            12135
+            "Oversized Vehicle",
+            9345
         ],
         "19": [
-            "Oversized Vehicle",
-            10585
+            "Aggressive Driving/Road Rage",
+            9176
         ],
         "20": [
-            "Lost Consciousness",
-            9910
+            "Brakes Defective",
+            5170
         ],
         "21": [
-            "Aggressive Driving/Road Rage",
-            9299
+            "Passenger Distraction",
+            5084
         ],
         "22": [
-            "Outside Car Distraction",
-            6559
+            "Fell Asleep",
+            4962
         ],
         "23": [
-            "Passenger Distraction",
-            6188
+            "Fatigued/Drowsy",
+            4477
         ],
         "24": [
-            "Prescription Medication",
-            5848
+            "Outside Car Distraction",
+            4005
         ],
         "25": [
-            "Brakes Defective",
-            5405
+            "Obstruction/Debris",
+            3273
         ],
         "26": [
-            "Fell Asleep",
-            4839
+            "Lost Consciousness",
+            3162
         ],
         "27": [
-            "Physical Disability",
-            3859
+            "Glare",
+            2930
         ],
         "28": [
-            "Obstruction/Debris",
-            3485
+            "Steering Failure",
+            2375
         ],
         "29": [
-            "Glare",
-            3261
+            "Failure to Keep Right",
+            2141
         ],
         "30": [
-            "Failure to Keep Right",
-            2570
+            "Tire Failure/Inadequate",
+            1926
         ],
         "31": [
-            "Steering Failure",
-            2409
+            "Illnes",
+            1812
         ],
         "32": [
-            "Tire Failure/Inadequate",
-            2006
+            "Pavement Defective",
+            1659
         ],
         "33": [
-            "Pavement Defective",
-            1828
+            "Driverless/Runaway Vehicle",
+            1453
         ],
         "34": [
-            "Illnes",
-            1661
+            "Animals Action",
+            1236
         ],
         "35": [
-            "Driverless/Runaway Vehicle",
-            1367
+            "Prescription Medication",
+            1123
         ],
         "36": [
-            "Animals Action",
-            1272
+            "Physical Disability",
+            1095
         ],
         "37": [
-            "Other Electronic Device",
-            1205
+            "Drugs (illegal)",
+            935
         ],
         "38": [
             "Lane Marking Improper/Inadequate",
-            1044
+            932
         ],
         "39": [
-            "Drugs (illegal)",
-            898
+            "Accelerator Defective",
+            863
         ],
         "40": [
-            "Illness",
-            885
+            "Traffic Control Device Improper/Non-Working",
+            825
         ],
         "41": [
-            "Accelerator Defective",
-            871
+            "Cell Phone (hand-Held)",
+            619
         ],
         "42": [
-            "Traffic Control Device Improper/Non-Working",
-            847
+            "Other Electronic Device",
+            361
         ],
         "43": [
-            "Cell Phone (hand-Held)",
-            582
+            "Tinted Windows",
+            235
         ],
         "44": [
-            "Reaction to Other Uninvolved Vehicle",
-            509
+            "Other Lighting Defects",
+            187
         ],
         "45": [
-            "Tinted Windows",
-            206
+            "Tow Hitch Defective",
+            172
         ],
         "46": [
-            "Other Lighting Defects",
-            192
+            "Illness",
+            166
         ],
         "47": [
-            "Tow Hitch Defective",
-            177
+            "Vehicle Vandalism",
+            162
         ],
         "48": [
-            "Drugs (Illegal)",
-            164
+            "Using On Board Navigation Device",
+            149
         ],
         "49": [
-            "Cell Phone (hands-free)",
-            159
+            "Headlights Defective",
+            146
         ],
         "50": [
-            "Headlights Defective",
-            150
+            "Eating or Drinking",
+            139
         ],
         "51": [
-            "Vehicle Vandalism",
-            147
+            "Reaction to Other Uninvolved Vehicle",
+            96
         ],
         "52": [
-            "Using On Board Navigation Device",
-            142
+            "Cell Phone (hands-free)",
+            94
         ],
         "53": [
-            "Eating or Drinking",
-            122
-        ],
-        "54": [
             "80",
             74
         ],
-        "55": [
+        "54": [
             "Shoulders Defective/Improper",
-            72
+            71
+        ],
+        "55": [
+            "Texting",
+            55
         ],
         "56": [
             "Windshield Inadequate",
-            58
+            47
         ],
         "57": [
-            "Texting",
-            51
-        ],
-        "58": [
-            "Cell Phone (hand-held)",
+            "Listening/Using Headphones",
             38
         ],
-        "59": [
-            "Listening/Using Headphones",
-            35
+        "58": [
+            "Drugs (Illegal)",
+            33
         ],
-        "60": [
+        "59": [
             "1",
             7
+        ],
+        "60": [
+            "Cell Phone (hand-held)",
+            3
         ]
     },
     "vehicle_types": {
         "1": [
             "Sedan",
-            948271
+            1007126
         ],
         "2": [
             "Station Wagon/Sport Utility Vehicle",
-            745430
+            789577
         ],
         "3": [
-            "PASSENGER VEHICLE",
-            195868
+            "Taxi",
+            87945
         ],
         "4": [
-            "SPORT UTILITY / STATION WAGON",
-            98145
+            "Pick-up Truck",
+            66454
         ],
         "5": [
-            "Taxi",
-            84307
+            "Box Truck",
+            53481
         ],
         "6": [
-            "Pick-up Truck",
-            62769
+            "Bike",
+            52490
         ],
         "7": [
-            "Box Truck",
-            50472
+            "4 dr sedan",
+            49591
         ],
         "8": [
-            "4 dr sedan",
-            49587
+            "Bus",
+            42772
         ],
         "9": [
-            "Bike",
-            47206
+            "PASSENGER VEHICLE",
+            30444
         ],
         "10": [
-            "Bus",
-            39593
+            "Tractor Truck Diesel",
+            19966
         ],
         "11": [
-            "Tractor Truck Diesel",
-            18820
+            "Van",
+            17339
         ],
         "12": [
-            "TAXI",
-            17409
+            "Motorcycle",
+            17014
         ],
         "13": [
-            "Van",
-            16376
+            "SPORT UTILITY / STATION WAGON",
+            16439
         ],
         "14": [
-            "Motorcycle",
-            15069
+            "E-Bike",
+            11284
         ],
         "15": [
-            "VAN",
-            13846
+            "Dump",
+            7925
         ],
         "16": [
-            "OTHER",
-            13724
-        ],
-        "17": [
-            "E-Bike",
-            9913
-        ],
-        "18": [
-            "LARGE COM VEH(6 OR MORE TIRES)",
-            7864
-        ],
-        "19": [
             "SMALL COM VEH(4 TIRES) ",
             7855
         ],
+        "17": [
+            "Ambulance",
+            7578
+        ],
+        "18": [
+            "Moped",
+            7363
+        ],
+        "19": [
+            "E-Scooter",
+            6972
+        ],
         "20": [
-            "BUS",
-            7569
+            "Convertible",
+            6269
         ],
         "21": [
-            "Dump",
-            7425
+            "Flat Bed",
+            5040
         ],
         "22": [
-            "Ambulance",
-            6955
+            "PK",
+            4942
         ],
         "23": [
-            "LIVERY VEHICLE",
-            6765
+            "Garbage or Refuse",
+            4812
         ],
         "24": [
-            "PICK-UP TRUCK",
-            6531
+            "Carry All",
+            3955
         ],
         "25": [
-            "E-Scooter",
-            6492
+            "2 dr sedan",
+            3200
         ],
         "26": [
-            "Convertible",
-            5882
+            "Tractor Truck Gasoline",
+            3152
         ],
         "27": [
-            "Moped",
-            5592
+            "TAXI",
+            2829
         ],
         "28": [
-            "BICYCLE",
-            5571
+            "Tow Truck / Wrecker",
+            2726
         ],
         "29": [
-            "Flat Bed",
-            4713
+            "OTHER",
+            2264
         ],
         "30": [
-            "PK",
-            4555
+            "VAN",
+            2104
         ],
         "31": [
-            "Garbage or Refuse",
-            4429
+            "Chassis Cab",
+            1783
         ],
         "32": [
-            "Carry All",
-            3706
+            "Motorscooter",
+            1738
         ],
         "33": [
-            "2 dr sedan",
-            3202
+            "Tanker",
+            1620
         ],
         "34": [
-            "Tractor Truck Gasoline",
-            2966
+            "Motorbike",
+            1289
         ],
         "35": [
-            "Tow Truck / Wrecker",
-            2511
+            "BUS",
+            1268
         ],
         "36": [
-            "MOTORCYCLE",
-            2006
+            "LIVERY VEHICLE",
+            1253
         ],
         "37": [
-            "AMBULANCE",
-            1717
+            "LARGE COM VEH(6 OR MORE TIRES)",
+            1160
         ],
         "38": [
-            "Motorscooter",
-            1673
+            "PICK-UP TRUCK",
+            1065
         ],
         "39": [
-            "Chassis Cab",
-            1656
+            "Concrete Mixer",
+            1014
         ],
         "40": [
-            "Tanker",
-            1512
+            "AMBULANCE",
+            964
         ],
         "41": [
-            "Motorbike",
-            1236
+            "Refrigerated Van",
+            939
         ],
         "42": [
-            "Concrete Mixer",
-            969
-        ],
-        "43": [
-            "Refrigerated Van",
-            915
-        ],
-        "44": [
             "van",
             775
         ],
-        "45": [
+        "43": [
             "Flat Rack",
-            638
+            699
+        ],
+        "44": [
+            "3-Door",
+            652
+        ],
+        "45": [
+            "Armored Truck",
+            643
         ],
         "46": [
-            "FIRE TRUCK",
-            630
-        ],
-        "47": [
-            "Armored Truck",
-            618
-        ],
-        "48": [
-            "3-Door",
-            596
-        ],
-        "49": [
             "AMBUL",
             570
         ],
-        "50": [
+        "47": [
+            "BICYCLE",
+            568
+        ],
+        "48": [
             "Beverage Truck",
             563
+        ],
+        "49": [
+            "FIRE TRUCK",
+            361
+        ],
+        "50": [
+            "MOTORCYCLE",
+            141
         ]
     }
 }

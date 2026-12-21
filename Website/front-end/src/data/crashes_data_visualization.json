@@ -1330,5 +1330,116 @@
                 ]
             }
         }
+    },
+    "2025": {
+        "total_crashes": 82914,
+        "rush_hour_crashes": 31212,
+        "injured": 48397,
+        "killed": 216,
+        "boroughs": {
+            "brooklyn": 26035,
+            "queens": 21229,
+            "bronx": 11897,
+            "manhattan": 13889,
+            "staten_island": 3052
+        },
+        "pedestrians": {
+            "injured": 8919,
+            "killed": 116
+        },
+        "cyclists": {
+            "injured": 4390,
+            "killed": 9
+        },
+        "motorists": {
+            "injured": 32181,
+            "killed": 59
+        },
+        "top_10": {
+            "contributing_factors": {
+                "1": [
+                    "Does Not Apply",
+                    54364
+                ],
+                "2": [
+                    "Driver Inattention/Distraction",
+                    23726
+                ],
+                "3": [
+                    "Failure to Yield Right-of-Way",
+                    6149
+                ],
+                "4": [
+                    "Following Too Closely",
+                    5369
+                ],
+                "5": [
+                    "Other Vehicular",
+                    4421
+                ],
+                "6": [
+                    "Passing or Lane Usage Improper",
+                    3846
+                ],
+                "7": [
+                    "Unsafe Speed",
+                    3134
+                ],
+                "8": [
+                    "Passing Too Closely",
+                    2964
+                ],
+                "9": [
+                    "Backing Unsafely",
+                    2584
+                ],
+                "10": [
+                    "Traffic Control Disregarded",
+                    2463
+                ]
+            },
+            "vehicle_types": {
+                "1": [
+                    "Sedan",
+                    58945
+                ],
+                "2": [
+                    "Station Wagon/Sport Utility Vehicle",
+                    44229
+                ],
+                "3": [
+                    "Bike",
+                    5288
+                ],
+                "4": [
+                    "Pick-up Truck",
+                    3693
+                ],
+                "5": [
+                    "Taxi",
+                    3653
+                ],
+                "6": [
+                    "Bus",
+                    3181
+                ],
+                "7": [
+                    "Box Truck",
+                    3018
+                ],
+                "8": [
+                    "Motorcycle",
+                    1945
+                ],
+                "9": [
+                    "Moped",
+                    1771
+                ],
+                "10": [
+                    "E-Bike",
+                    1372
+                ]
+            }
+        }
     }
 }
